@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reja</title>
+    <link rel="stylesheet">
+
+</head>
+<body style="background-color:#d6d6e3;">
+
+<div class="container">
+
+    <h1 style="text-align:center;">
+        REJA VA MAQSADLAR
+    </h1>
+
+    <form id="create-form" action="/create-item" method="POST">
+
+        <div style="display:flex; gap:10px;">
+
+            <input
+                id="create-field"
+                name="item"
+                type="text"
+                autofocus
+                autocomplete="off"
+                style="
+                    flex:1;
+                    padding:12px;
+                    border:1px solid #ccc;
+                    border-radius:5px;
+                "
+            >
+
+            <button
+                type="submit"
+                style="
+                    background:#4585ff;
+                    color:white;
+                    border:none;
+                    padding:12px 20px;
+                    border-radius:8px;
+                    cursor:pointer;
+                "
+            >
+                Yangi Harid Qo'shish
+            </button>
+
+        </div>
+         <button
+    id="delete-all-btn"
+    style="
+      background:red;
+      color:white;
+      border:none;
+      padding:8px 12px;
+      border-radius:5px;
+      cursor:pointer;
+      font-size:12px;
+    "
+  >
+    Hammasini O'chirish
+  </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
