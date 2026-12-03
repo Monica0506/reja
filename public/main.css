@@ -18,12 +18,18 @@
     align-items: center;
     margin-top: 2px;
     background-color: rgb(175, 210, 240);
+     
 }
+
+
 .main_frame .left-frame{
     position: relative;
     width: 305px;
     height: 1315px;
     background-color: white;
+    
+    padding: 25px;
+
 
 }
 
@@ -35,9 +41,77 @@
     margin-right: 27px;
     display: flex;
     flex-direction: column;
-    background-color: antiquewhite;
 
  }
+  .hero{
+    width: 100%;
+    height: 460px;
+    background: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.hero_left{
+    width: 45%;
+}
+
+.hero_left h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero_left p{
+    width: 420px;
+    font-size: 16px;
+    line-height: 24px;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.hero_left button{
+    width: 150px;
+    height: 50px;
+    background: orange;
+    border: none;
+}
+
+.hero_right{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero_right img{
+    width: 320px;
+}
+
+.circle{
+    position:absolute;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+}
+
+.green{
+    border:2px solid #4cd137;
+    top:40px;
+    left:380px;
+}
+
+.orange{
+    border:2px solid #ffb400;
+    top:20px;
+    left:20px;
+}
+
+
+
+
 
  .main_frame .right-frame{
     position: relative;
@@ -77,21 +151,14 @@
 .main_frame .left-frame .marginer{
     position: relative;
     width: 220px;
-    height: 0px;
+    height: 1px;
     margin-left: 40px;
     margin-bottom: 25px;
     margin-top: 39px;
 
 }
 
-.main_frame .left-frame .left_2{
-        position: relative;
-    width: 221px;
-    height: 126px;
-    margin-left: 44px;
-  
 
-}
 
 .left_1-2{
     width:100%;
@@ -112,13 +179,6 @@ color: black;
 
 }
 
-.main_frame .left-frame .left_3{
-        position: relative;
-    width: 220px;
-    height: 153px;
-    margin-left: 45px;
-    margin-top: 25px;
-    }
 
 .main_frame .left-frame .left_1-3{
 
@@ -161,13 +221,135 @@ color: black;
 
 }
 
-     .main_frame .left-frame .left_4{
+
+
+.main_frame .left-frame .left_2{
+        position: relative;
+    width: 221px;
+    height: 126px;
+    margin-left: 44px;
+  
+
+}
+
+
+.row{
+    /* Age */
+width: 221px;
+height: 25px;
+position:relative;
+ display: flex;
+    flex-direction: row;
+     justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+
+}
+
+.label{
+    /* Rectangle 2 */
+
+height: 24px;
+    background: orange;
+    padding: 4px 10px;
+    
+    display: inline-block;
+    width: 100px;      /* hammasi bir xil en */
+    background: orange;
+    
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+.main_frame .left-frame .left_3{
+        position: relative;
+    width: 220px;
+    height: 153px;
+    margin-left: 45px;
+    margin-top: 25px;
+    }
+ 
+
+.lang-info{
+width: 220px;
+height: 24px;
+}
+
+.languages{
+    width: 220px;
+}
+
+.languages h3{
+    margin-bottom: 20px;
+}
+
+.lang{
+    margin-bottom: 15px;
+}
+
+.lang-info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.progress{
+    width: 100%;
+    height: 4px;
+    border: 1px solid orange;
+}
+
+.fill{
+    height: 100%;
+    background-color: orange;
+}
+
+.bangla{
+    width: 100%;
+}
+
+.english{
+    width: 80%;
+}
+
+.spanish{
+    width: 60%;
+}
+
+
+
+
+     .main_frame .left-frame .extra-skills{
         position: relative;
     width: 220px;
     height: 252px;
     margin-left: 45px;
     margin-top: 25px;
 }
+
+.box{
+    width: 10px;
+    height: 10px;
+    border: 2px solid orange;
+    position: relative;
+}
+
+.box::after{
+    content: "";
+    width: 4px;
+    height: 4px;
+    background: orange;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
+
+
 
      .main_frame .left-frame .left_5{
         position: relative;
@@ -176,3 +358,5 @@ color: black;
     margin-left: 45px;
     margin-top: 25px;
      }
+
+
