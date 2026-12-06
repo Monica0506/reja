@@ -63,11 +63,13 @@ app.get("/author", function(req , res){
     res.render("author",  { user:user})  // ejs ni html qiladi
 })
 
+app.get('/', function(req,res) {res.render("rejalar")})
+app.post('/create-item', (req,res)=>{})
 
 const server = http.createServer(app);
 let PORT=3000
 server.listen(PORT, function(){
-    console.log(`the server is runnnng successfully on port:  ${3000}`)
+    console.log(`the server is runnnng successfully on port:  ${3000}, http://localhost:3000`)
 })
 
 
