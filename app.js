@@ -4,8 +4,10 @@ const express =require('express')
 const app = express()
  //core package
 const { Script } = require('vm') //destructure / to use js in other muhit
-//mongodb  connect 
+//mongodb shaqirish
 
+
+const db =require("./server").db()
 
 
 // const vm = require('vm');
