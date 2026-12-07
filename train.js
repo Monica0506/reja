@@ -1,3 +1,29 @@
+//task B
+// Shunday function tuzing, u 1ta string parametrga ega bolsin,
+//  hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+// MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+function countDigits(word){
+  
+    let count=0;
+   for(let number = 0; number < word.length; number++) {
+     if (word[number] >="0" && word[number] <= "9") {
+         count++ } }
+        return count}
+
+smth=countDigits("ad2a54y79wet0sfgb9")
+
+console.log(smth)
+
+
+
+
+
+
+
+
+
+
 
 //Masalani izohi
 // A-TASK: 
