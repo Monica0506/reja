@@ -10,17 +10,6 @@ const { Script } = require('vm') //destructure / to use js in other muhit
 const db =require("./server").db()
 
 
-// const vm = require('vm');
-
-// const Script = vm.Script;
-
-// const { Script } = require('vm');
-
-// const script = new Script('5 + 10');
-
-// console.log(script.runInThisContext())
-
-
 
 //1 kirish kode
 
@@ -37,13 +26,21 @@ app.set("views", "views")
 app.set("view engine", "ejs")
 
 
-app.post('/create-item', (req,res)=>{})
+app.post('/create-item', (req,res)=>{
+    console.log("user entered here /create-item")
+    console.log(req.body)
+    const  new_reja=req.body.reja
+   db.collection('plans').insertOne({reja:new_reja}, (err,data)=>{
+    if(err){
+        console.log(err)
+        res.end('smth went wrong')
+    }else{
+        res.end('successfully added')
+    }
+   })
+})
 //4 routing code
 
-// app.get("/", function(req , res){
-//     // res.end("hello world")
-//     res.end(`<h1 style="background:red">"hello world by me" </h1>`)
-// })
 app.get("/hello", function(req , res){
     // res.end("hello world")
     res.end(`<h1 style="background:red">"hello world by me" </h1>`)
@@ -51,7 +48,7 @@ app.get("/hello", function(req , res){
 
 
 app.get("/gift", function(req , res){  //mana shu kodni ishga tushir.
-    // res.end("hello world")
+
     res.end(`<h1 style="background:red">"sz sovgalar bolimidasz" </h1>`)
 })
 
@@ -61,36 +58,25 @@ app.get("/author", function(req , res){
     res.render("author",  { user:user})  // ejs ni html qiladi
 })
 
-app.get('/', function(req,res) {res.render("reja")})
+app.get('/', function(req,res) {
+    console.log("user entered here /")
+    db.collection('plans').find().toArray((err, data)=>{
+    if(err){
+        console.log(err)
+        res.end("smth went wrong")
+    } else{
+        
+        
+    
+    res.render("reja",{items:data} )
+
+         }   
+    })
+    
+})
 
 
 
 
 module.exports=app
 
-//========================================
-//package json bu loyihaninig yuragi 
-// bu  3ga bolinadi
-// 1 loyiha haqida malumotlar
-// 2 starting  Script
-// 3 ishlatilgan packagelar
-
-
-
-//devdependencies neccessary during develop
-// deependencies will be needed in production and develeop as well
-
-
-
-//mvc
-// Model → ma'lumotlar bilan ishlaydi
-// View → foydalanuvchiga ko'rsatadi
-// Controller → ikkalasini bog'laydi
-
-
-
-// DI (Dependency Injection)
-
-
-
-//we are using BSSR(ejs) we are using this to build our frontend
