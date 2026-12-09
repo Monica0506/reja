@@ -1,3 +1,5 @@
+
+
 console.log("FrontEnd JS ishga tushdi")
 
 function itemTemplate(item){return ` <li style="
@@ -59,4 +61,25 @@ document.getElementById("create-form").addEventListener("submit", function (e){
     .catch((err)=>{
         console.log(" try again")
     })
+})
+document.addEventListener("click", function(e){
+    console.log(e.target)
+    //delete
+    if(e.target.classList.contains("delete-me")){
+      if(confirm("Aniq ochirmoqchimisz?")){
+        axios.post("/delete-item", {id:e.target.getAttribute("data-id")})
+        .then((response)=>{
+            console.log(response.data);
+            e.target.parentElement.parentElement.remove()
+        })
+        .catch((err)=>{
+            console.log("pls try again")
+        })
+      }
+    }
+
+    //edit
+    if(e.target.classList.contains("edit-me")){
+        alert("siz edit tugmasini bosdingiz")
+    }
 })
