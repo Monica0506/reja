@@ -1,3 +1,26 @@
+//task D
+//Shunday function tuzing, u 2ta string parametr ega bolsin
+// , hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
+
+//MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
+ function checkContent(a, b) {
+  if (a.length !== b.length) {
+    return false;
+  }
+
+  for (let i = 0; i < a.length; i++) {
+    if (b.includes(a[i])) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+console.log(checkContent("mit", "itm")); 
+
+
+
 //MITASK-C 
 
 //Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
@@ -17,36 +40,36 @@
 // shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!=> vaqtni returnnnnnnn
 
 
-class Shop{
-  constructor(cola, non, shashlik){
-    this.cola=cola;
-    this.shashlik=shashlik;
-    this.non=non;
-  }
-   qabul(products, amount){
-    this[products] +=amount
+// class Shop{
+//   constructor(cola, non, shashlik){
+//     this.cola=cola;
+//     this.shashlik=shashlik;
+//     this.non=non;
+//   }
+//    qabul(products, amount){
+//     this[products] +=amount
 
-   }
-   sotish(products, amount){
-    this[products]-=amount
-   }
-
-
-qoldiq(){
-  let time=  new Date().toLocaleTimeString("en-GB");
-  return` hozir ${time}da  ${this.non} ta non, ${this.shashlik} six shashlik va ${this.cola} ta cola mavjud`
-}
-
-}
+//    }
+//    sotish(products, amount){
+//     this[products]-=amount
+//    }
 
 
-const shop=new Shop(4, 5, 3)
-console.log(shop.qoldiq())
+// qoldiq(){
+//   let time=  new Date().toLocaleTimeString("en-GB");
+//   return` hozir ${time}da  ${this.non} ta non, ${this.shashlik} six shashlik va ${this.cola} ta cola mavjud`
+// }
 
-shop.sotish("non", 2);
-shop.qabul("cola", 5);
+// }
 
-console.log(shop.qoldiq());
+
+// const shop=new Shop(4, 5, 3)
+// console.log(shop.qoldiq())
+
+// shop.sotish("non", 2);
+// shop.qabul("cola", 5);
+
+// console.log(shop.qoldiq());
 
 
 
