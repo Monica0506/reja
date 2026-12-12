@@ -23,7 +23,7 @@ function itemTemplate(item){return ` <li style="
             display:flex;
             gap:5px;
         ">
-            <button data-id="${item._id}" style="
+            <button type="button" class="edit-me"  data-id="${item._id}" style="
                 border:none;
                 background:#777;
                 color:white;
@@ -35,7 +35,7 @@ function itemTemplate(item){return ` <li style="
                 O'zgartirish
             </button>
 
-            <button  data-id="${item._id}" style="
+            <button  type="button" class="delete-me" data-id="${item._id}" style="
                 border:none;
                 background:#e74c3c;
                 color:white;
