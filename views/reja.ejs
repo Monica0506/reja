@@ -1,65 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reja</title>
     <link rel="stylesheet">
-
 </head>
+
 <body style="background-color:#d6d6e3;">
 
-<div class="container">
+    <div class="container">
 
-    <h1 style="text-align:center;">
-        REJA VA MAQSADLAR
-    </h1>
+        <h1 style="text-align:center;">
+            REJA VA MAQSADLAR
+        </h1>
 
-    <form id="create-form" action="/create-item" method="POST">
+        <form id="create-form" action="/create-item" method="POST">
 
-        <div style="display:flex; gap:10px;">
+            <div style="display:flex; gap:10px;">
 
-            <input
-                id="create-field"
-                name="reja"
-                type="text"
-                autofocus
-                autocomplete="off"
-                style="
+                <input id="create-field" name="reja" type="text" autofocus autocomplete="off" style="
                     flex:1;
                     padding:12px;
                     border:1px solid #ccc;
                     border-radius:5px;
-                "
-            >
-            
+                ">
 
-            <button
-                type="submit"
-                style="
+
+                <button type="submit" style="
                     background:#4585ff;
                     color:white;
                     border:none;
                     padding:12px 20px;
                     border-radius:8px;
                     cursor:pointer;
-                "
-            >
-                Yangi reja qoshish
-            </button>
+                ">
+                    Yangi reja qoshish
+                </button>
 
-        </div>
-     
+            </div>
 
-        <ul id="item-list" style="
+
+            <ul id="item-list" style="
     width:90%;
     margin:20px auto;
     padding:0;
     list-style:none;
 ">
 
-   <% items.map(function(item){%>
-  <li style="
+                <% items.map(function(item){%>
+                    <li style="
         background:#d6edf0;
         padding:12px 15px;
         display:flex;
@@ -67,18 +58,18 @@
         align-items:center;
         border-radius:2px;
     ">
-        <span class="item-text" style="
+                        <span class="item-text" style="
             color:#333;
             font-size:16px;
         ">
-        <%= item.reja%>
-        </span>
+                            <%= item.reja%>
+                        </span>
 
-        <div style="
+                        <div style="
             display:flex;
             gap:5px;
         ">
-            <button type="button" class="edit-me" data-id="<%=item._id%>" style="
+                            <button type="button" class="edit-me" data-id="<%=item._id%>" style="
                 border:none;
                 background:#777;
                 color:white;
@@ -87,10 +78,10 @@
                 border-radius:2px;
                 cursor:pointer;
             ">
-                O'zgartirish
-            </button>
+                                O'zgartirish
+                            </button>
 
-            <button  type="button" class="delete-me" data-id="<%=item._id%>" style="
+                            <button type="button" class="delete-me" data-id="<%=item._id%>" style="
                 border:none;
                 background:#e74c3c;
                 color:white;
@@ -99,19 +90,16 @@
                 border-radius:2px;
                 cursor:pointer;
             ">
-                O'chirish
-            </button>
-        </div>
-    </li>
+                                O'chirish
+                            </button>
+                        </div>
+                    </li>
 
 
-    <%
-   }) %> </ul>
-  
-       <button
-       type="button"
-    id="delete-all-btn"
-    style="
+                    <% }) %>
+            </ul>
+
+            <button type="button" id="delete-all-btn" style="
       background:red;
       color:white;
       border:none;
@@ -119,16 +107,16 @@
       border-radius:5px;
       cursor:pointer;
       font-size:12px;
-    "
-  >
-    Hammasini rejalarni  O'chirish
-  </button>
+    ">
+                Hammasini rejalarni O'chirish
+            </button>
 
-    </form>
+        </form>
 
-</div>
+    </div>
 
-<script src="https://unpkg.com/axios/dist/axios.min.js"></script>
- <script src="/browser.js"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script src="/browser.js"></script>
 </body>
+
 </html>

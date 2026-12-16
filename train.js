@@ -1,23 +1,56 @@
+// Yagona string argumentga ega findDoublers nomli function tuzing
+// Agar stringda bittadan ortiq bir xil harflar ishtirok etgan bo'lsa
+// true yokida false natija qaytarsin.
+
+// MASALAN: findDoublers("hello"); natija true qaytadi. Sababi ikki marotaba takrorlangan 'll' harfi mavjud!
+
+
+function findDoublers(a) {
+    for (let i = 0; i < a.length; i++) {
+        for (let j = i + 1; j < a.length; j++) {
+            if (a[i] === a[j]) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
+console.log(findDoublers("hello")); 
+console.log(findDoublers("cat"));  
+console.log(findDoublers("apple"));
+
+
+
+
+
+
+
+
+
+
+
+
 //task D
 //Shunday function tuzing, u 2ta string parametr ega bolsin
 // , hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
 
 //MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
- function checkContent(a, b) {
-  if (a.length !== b.length) {
-    return false;
-  }
+//  function checkContent(a, b) {
+//   if (a.length !== b.length) {
+//     return false;
+//   }
 
-  for (let i = 0; i < a.length; i++) {
-    if (b.includes(a[i])) {
-      return true;
-    }
-  }
+//   for (let i = 0; i < a.length; i++) {
+//     if (b.includes(a[i])) {
+//       return true;
+//     }
+//   }
 
-  return false;
-}
+//   return false;
+// }
 
-console.log(checkContent("mit", "itm")); 
+// console.log(checkContent("mit", "itm")); 
 
 
 
