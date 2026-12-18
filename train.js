@@ -1,3 +1,24 @@
+// Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1
+
+
+function countVowels(a){
+    let count= 0;
+    if(typeof a === "string"){
+       for(let i=0 ; i<a.length; i++ ){  if ("aeiou".includes(a[i])) {
+            count++;}
+    
+}}
+return count }
+
+
+
+console.log(countVowels("string"))
+
+
+
+
+
 // Yagona string argumentga ega findDoublers nomli function tuzing
 // Agar stringda bittadan ortiq bir xil harflar ishtirok etgan bo'lsa
 // true yokida false natija qaytarsin.
@@ -5,20 +26,20 @@
 // MASALAN: findDoublers("hello"); natija true qaytadi. Sababi ikki marotaba takrorlangan 'll' harfi mavjud!
 
 
-function findDoublers(a) {
-    for (let i = 0; i < a.length; i++) {
-        for (let j = i + 1; j < a.length; j++) {
-            if (a[i] === a[j]) {
-                return true;
-            }
-        }
-    }
-    return false;
-}
+// function findDoublers(a) {
+//     for (let i = 0; i < a.length; i++) {
+//         for (let j = i + 1; j < a.length; j++) {
+//             if (a[i] === a[j]) {
+//                 return true;
+//             }
+//         }
+//     }
+//     return false;
+// }
 
-console.log(findDoublers("hello")); 
-console.log(findDoublers("cat"));  
-console.log(findDoublers("apple"));
+// console.log(findDoublers("hello")); 
+// console.log(findDoublers("cat"));  
+// console.log(findDoublers("apple"));
 
 
 
